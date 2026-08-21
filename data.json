@@ -1,0 +1,689 @@
+{
+    "steps": [
+        {
+            "id": -1,
+            "latitude": 21.02619299,
+            "longitude": 105.79133811,
+            "bearing": 180,
+            "bearing_range": 0,
+            "distance": 902.0,
+            "duration": 146.3
+        },
+        {
+            "id": 6342,
+            "latitude": 21.0255638,
+            "longitude": 105.7915887,
+            "bearing": null,
+            "bearing_range": null,
+            "distance": 152.5,
+            "duration": 14.8
+        },
+        {
+            "id": 6339,
+            "latitude": 21.0243209,
+            "longitude": 105.7914327,
+            "bearing": null,
+            "bearing_range": null,
+            "distance": 248.5,
+            "duration": 28.0
+        },
+        {
+            "id": 6340,
+            "latitude": 21.0239332,
+            "longitude": 105.7912097,
+            "bearing": null,
+            "bearing_range": null,
+            "distance": 0.0,
+            "duration": 0.0
+        }
+    ],
+    "total_duration": 189.1,
+    "total_distance": 1303.0,
+    "polyline": "gli_CurtdSF?~@zANVo@d@IHJNDFKH{@n@YPKWkBkEsA{CMYKWWi@cCuFSe@b@e@JMdCqCJKTYl@o@`@a@FGF?LApAEr@A\\A\\Kf@r@j@x@n@~@HJd@r@NRXQKOq@cAk@y@",
+    "raw_routes": [
+        {
+            "legs": [
+                {
+                    "steps": [
+                        {
+                            "intersections": [
+                                {
+                                    "out": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        180
+                                    ],
+                                    "location": [
+                                        105.787468,
+                                        21.024837
+                                    ]
+                                },
+                                {
+                                    "out": 1,
+                                    "in": 0,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        240,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.787005,
+                                        21.024476
+                                    ]
+                                },
+                                {
+                                    "out": 2,
+                                    "in": 1,
+                                    "entry": [
+                                        true,
+                                        false,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        150,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.786696,
+                                        21.024637
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "gli_CurtdSF?~@zANVo@d@IH",
+                            "maneuver": {
+                                "bearing_after": 180,
+                                "bearing_before": 0,
+                                "location": [
+                                    105.787468,
+                                    21.024837
+                                ],
+                                "type": "depart"
+                            },
+                            "name": "",
+                            "mode": "driving",
+                            "weight": 34,
+                            "duration": 34,
+                            "distance": 119.5
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 1,
+                                    "in": 0,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        150,
+                                        240,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.786654,
+                                        21.02469
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "iki_CqmtdSJNDF",
+                            "maneuver": {
+                                "bearing_after": 233,
+                                "bearing_before": 322,
+                                "location": [
+                                    105.786654,
+                                    21.02469
+                                ],
+                                "modifier": "left",
+                                "type": "turn"
+                            },
+                            "name": "",
+                            "mode": "driving",
+                            "weight": 6.1,
+                            "duration": 6.1,
+                            "distance": 16.6
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 2,
+                                    "in": 0,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        150,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.786526,
+                                        21.0246
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "wji_CyltdSKH{@n@YP",
+                            "maneuver": {
+                                "bearing_after": 323,
+                                "bearing_before": 232,
+                                "location": [
+                                    105.786526,
+                                    21.0246
+                                ],
+                                "modifier": "right",
+                                "type": "turn"
+                            },
+                            "name": "Ngõ 6 Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 12.4,
+                            "duration": 12.4,
+                            "distance": 66.7
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 0,
+                                    "in": 1,
+                                    "entry": [
+                                        true,
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        150,
+                                        240,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.786145,
+                                        21.025085
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "ymi_CmjtdSKWkBkEsA{CMY",
+                            "maneuver": {
+                                "bearing_after": 60,
+                                "bearing_before": 323,
+                                "location": [
+                                    105.786145,
+                                    21.025085
+                                ],
+                                "modifier": "right",
+                                "type": "turn"
+                            },
+                            "name": "",
+                            "mode": "driving",
+                            "weight": 35.4,
+                            "duration": 35.4,
+                            "distance": 245.5
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 0,
+                                    "in": 2,
+                                    "entry": [
+                                        true,
+                                        true,
+                                        false,
+                                        false
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        150,
+                                        240,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.788199,
+                                        21.026179
+                                    ]
+                                },
+                                {
+                                    "out": 0,
+                                    "in": 2,
+                                    "entry": [
+                                        true,
+                                        false,
+                                        false,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        60,
+                                        150,
+                                        240,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.788315,
+                                        21.026242
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "sti_CgwtdSKWWi@cCuFSe@",
+                            "maneuver": {
+                                "bearing_after": 59,
+                                "bearing_before": 59,
+                                "location": [
+                                    105.788199,
+                                    21.026179
+                                ],
+                                "modifier": "straight",
+                                "type": "new name"
+                            },
+                            "name": "",
+                            "mode": "driving",
+                            "weight": 30.9,
+                            "duration": 30.9,
+                            "distance": 209.2
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 1,
+                                    "in": 2,
+                                    "entry": [
+                                        true,
+                                        true,
+                                        false,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        135,
+                                        240,
+                                        315
+                                    ],
+                                    "location": [
+                                        105.789947,
+                                        21.027116
+                                    ]
+                                },
+                                {
+                                    "out": 1,
+                                    "in": 3,
+                                    "entry": [
+                                        true,
+                                        true,
+                                        true,
+                                        false
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        135,
+                                        225,
+                                        315
+                                    ],
+                                    "location": [
+                                        105.79113,
+                                        21.026039
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "ozi_CebudSb@e@JMdCqCJKTYl@o@`@a@FGF?",
+                            "maneuver": {
+                                "bearing_after": 133,
+                                "bearing_before": 59,
+                                "location": [
+                                    105.789947,
+                                    21.027116
+                                ],
+                                "modifier": "right",
+                                "type": "turn"
+                            },
+                            "name": "Phố Trương Công Giai",
+                            "mode": "driving",
+                            "weight": 27.4,
+                            "duration": 27.4,
+                            "distance": 243.5
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "in": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        330
+                                    ],
+                                    "location": [
+                                        105.791584,
+                                        21.025556
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "wpi_CkludS",
+                            "maneuver": {
+                                "bearing_after": 0,
+                                "bearing_before": 146,
+                                "location": [
+                                    105.791584,
+                                    21.025556
+                                ],
+                                "type": "arrive"
+                            },
+                            "name": "Phố Trương Công Giai",
+                            "mode": "driving",
+                            "weight": 0.1,
+                            "duration": 0.1,
+                            "distance": 0.9
+                        }
+                    ],
+                    "weight": 146.3,
+                    "summary": "Ngõ 6 Dương Đình Nghệ, Phố Trương Công Giai",
+                    "duration": 146.3,
+                    "distance": 902
+                },
+                {
+                    "steps": [
+                        {
+                            "intersections": [
+                                {
+                                    "out": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        177
+                                    ],
+                                    "location": [
+                                        105.791584,
+                                        21.025556
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "wpi_CkludSLApAEr@A\\A\\K",
+                            "maneuver": {
+                                "bearing_after": 177,
+                                "bearing_before": 0,
+                                "location": [
+                                    105.791584,
+                                    21.025556
+                                ],
+                                "type": "depart"
+                            },
+                            "name": "Phố Trương Công Giai",
+                            "mode": "driving",
+                            "weight": 11.1,
+                            "duration": 12.5,
+                            "distance": 116.1
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 2,
+                                    "in": 3,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true,
+                                        false
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        150,
+                                        225,
+                                        345
+                                    ],
+                                    "location": [
+                                        105.791701,
+                                        21.024518
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "gji_CcmudSf@r@",
+                            "maneuver": {
+                                "bearing_after": 230,
+                                "bearing_before": 160,
+                                "location": [
+                                    105.791701,
+                                    21.024518
+                                ],
+                                "modifier": "right",
+                                "type": "turn"
+                            },
+                            "name": "Phố Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 2.3,
+                            "duration": 2.3,
+                            "distance": 35.4
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "in": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        51
+                                    ],
+                                    "location": [
+                                        105.791436,
+                                        21.024317
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "_ii_CokudS",
+                            "maneuver": {
+                                "bearing_after": 0,
+                                "bearing_before": 231,
+                                "location": [
+                                    105.791436,
+                                    21.024317
+                                ],
+                                "type": "arrive"
+                            },
+                            "name": "Phố Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 0,
+                            "duration": 0,
+                            "distance": 0
+                        }
+                    ],
+                    "weight": 14.8,
+                    "summary": "Phố Trương Công Giai, Phố Dương Đình Nghệ",
+                    "duration": 14.8,
+                    "distance": 152.5
+                },
+                {
+                    "steps": [
+                        {
+                            "intersections": [
+                                {
+                                    "out": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        231
+                                    ],
+                                    "location": [
+                                        105.791436,
+                                        21.024317
+                                    ]
+                                },
+                                {
+                                    "out": 1,
+                                    "in": 0,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        225,
+                                        270
+                                    ],
+                                    "location": [
+                                        105.790511,
+                                        21.023617
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "_ii_CokudSj@x@n@~@HJd@r@NR",
+                            "maneuver": {
+                                "bearing_after": 231,
+                                "bearing_before": 0,
+                                "location": [
+                                    105.791436,
+                                    21.024317
+                                ],
+                                "type": "depart"
+                            },
+                            "name": "Phố Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 13.6,
+                            "duration": 13.6,
+                            "distance": 137.4
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "out": 1,
+                                    "in": 0,
+                                    "entry": [
+                                        false,
+                                        true,
+                                        true
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        150,
+                                        225
+                                    ],
+                                    "location": [
+                                        105.790407,
+                                        21.023538
+                                    ]
+                                },
+                                {
+                                    "out": 0,
+                                    "in": 2,
+                                    "entry": [
+                                        true,
+                                        false,
+                                        false
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        225,
+                                        330
+                                    ],
+                                    "location": [
+                                        105.790498,
+                                        21.02341
+                                    ]
+                                },
+                                {
+                                    "out": 0,
+                                    "in": 2,
+                                    "entry": [
+                                        true,
+                                        false,
+                                        false
+                                    ],
+                                    "bearings": [
+                                        45,
+                                        210,
+                                        225
+                                    ],
+                                    "location": [
+                                        105.79058,
+                                        21.023471
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "cdi_CaeudSXQKOq@cAk@y@",
+                            "maneuver": {
+                                "bearing_after": 146,
+                                "bearing_before": 230,
+                                "location": [
+                                    105.790407,
+                                    21.023538
+                                ],
+                                "modifier": "uturn",
+                                "type": "continue"
+                            },
+                            "name": "Phố Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 14.4,
+                            "duration": 14.4,
+                            "distance": 111
+                        },
+                        {
+                            "intersections": [
+                                {
+                                    "in": 0,
+                                    "entry": [
+                                        true
+                                    ],
+                                    "bearings": [
+                                        231
+                                    ],
+                                    "location": [
+                                        105.791207,
+                                        21.023937
+                                    ]
+                                }
+                            ],
+                            "driving_side": "right",
+                            "geometry": "sfi_CajudS",
+                            "maneuver": {
+                                "bearing_after": 0,
+                                "bearing_before": 51,
+                                "location": [
+                                    105.791207,
+                                    21.023937
+                                ],
+                                "type": "arrive"
+                            },
+                            "name": "Phố Dương Đình Nghệ",
+                            "mode": "driving",
+                            "weight": 0,
+                            "duration": 0,
+                            "distance": 0
+                        }
+                    ],
+                    "weight": 28,
+                    "summary": "Phố Dương Đình Nghệ",
+                    "duration": 28,
+                    "distance": 248.5
+                }
+            ],
+            "weight_name": "routability",
+            "geometry": "gli_CurtdSF?~@zANVo@d@IHJNDFKH{@n@YPKWkBkEsA{CMYKWWi@cCuFSe@b@e@JMdCqCJKTYl@o@`@a@FGF?LApAEr@A\\A\\Kf@r@j@x@n@~@HJd@r@NRXQKOq@cAk@y@",
+            "weight": 189.1,
+            "duration": 189.1,
+            "distance": 1303
+        }
+    ],
+    "invalid_points": [],
+"warning_points": []
+}

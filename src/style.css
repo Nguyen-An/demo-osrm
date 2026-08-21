@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #e5edf6;
+  background: #07111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html, body, #app { min-height: 100%; margin: 0; }
+button { font: inherit; }
+
+.mapboxgl-popup-content {
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #172033;
+  box-shadow: 0 12px 34px rgb(7 17 31 / 24%);
+}
+
+.mapboxgl-popup-close-button { padding: 4px 8px; }
+.mapboxgl-ctrl-group { overflow: hidden; border-radius: 10px !important; }
+
+.route-map-canvas.mapboxgl-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.openstreet-map-canvas.leaflet-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  font-family: inherit;
+}
+
+.osm-step-icon {
+  background: transparent;
+  border: 0;
+}
+
+.osm-step-icon span {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  border: 3px solid #ffffff;
+  border-radius: 9999px;
+  background: #334155;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  box-shadow: 0 4px 14px rgb(7 17 31 / 35%);
+}
+
+.osm-step-icon span.is-start { background: #34d399; color: #07111f; }
+.osm-step-icon span.is-end { background: #fb7185; color: #07111f; }
+
+.osm-direction-icon {
+  background: transparent;
+  border: 0;
+}
+
+.osm-direction-icon span {
+  display: block;
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 18px;
+  text-align: center;
+  text-shadow: -1px -1px 0 #075985, 1px -1px 0 #075985, -1px 1px 0 #075985, 1px 1px 0 #075985;
+}
+
+.osm-oneway-icon {
+  background: transparent;
+  border: 0;
+}
+
+.osm-oneway-icon span {
+  display: block;
+  color: #f59e0b;
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 18px;
+  text-align: center;
+  text-shadow: -1px -1px 0 #ffffff, 1px -1px 0 #ffffff, -1px 1px 0 #ffffff, 1px 1px 0 #ffffff, 0 0 4px #ffffff;
+}
+
+.osm-playback-marker {
+  filter: drop-shadow(0 0 5px rgb(239 68 68 / 85%));
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  color: #172033;
+}
+
+.route-playback-marker {
+  position: relative;
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 4px solid #ffffff;
+  border-radius: 9999px;
+  background: #ef4444;
+  box-shadow: 0 0 0 4px rgb(239 68 68 / 28%), 0 3px 12px rgb(7 17 31 / 45%);
+  pointer-events: none;
+}
+
+.route-playback-marker::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border: 2px solid rgb(239 68 68 / 65%);
+  border-radius: inherit;
+  animation: route-playback-pulse 1.4s ease-out infinite;
+}
+
+@keyframes route-playback-pulse {
+  from { opacity: 0.9; transform: scale(0.55); }
+  to { opacity: 0; transform: scale(1.35); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-playback-marker::after { animation: none; }
+}
