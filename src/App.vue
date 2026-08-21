@@ -6,6 +6,9 @@
     <RouterLink class="rounded-lg px-3 py-2 transition hover:bg-slate-100" active-class="bg-emerald-100 text-emerald-800" to="/OpenStreetMap">
       OpenStreetMap
     </RouterLink>
+    <RouterLink class="rounded-lg px-3 py-2 transition hover:bg-slate-100" active-class="bg-violet-100 text-violet-800" to="/BearingCompass">
+      La bàn
+    </RouterLink>
   </nav>
   <RouterView />
 </template>
