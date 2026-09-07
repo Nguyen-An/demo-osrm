@@ -1,0 +1,1118 @@
+{
+    "signals": [
+        {
+            "id": "12320258738",
+            "lat": 35.8470877,
+            "lng": 139.5603944,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 257.5
+        },
+        {
+            "id": "12320258737",
+            "lat": 35.847016,
+            "lng": 139.5605532,
+            "source": "osm",
+            "distance_from_route": 8.9,
+            "route_offset": 265.5
+        },
+        {
+            "id": "1328436283",
+            "lat": 35.8457958,
+            "lng": 139.5629983,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 534.7
+        },
+        {
+            "id": "1328435832",
+            "lat": 35.843011,
+            "lng": 139.5672296,
+            "source": "jartic",
+            "distance_from_route": 0.0,
+            "route_offset": 1039.6
+        },
+        {
+            "id": "11695874795",
+            "lat": 35.8425547,
+            "lng": 139.5695075,
+            "source": "osm",
+            "distance_from_route": 8.0,
+            "route_offset": 1248.1
+        },
+        {
+            "id": "718502651",
+            "lat": 35.8424719,
+            "lng": 139.5695911,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 1261.1
+        },
+        {
+            "id": "564628192",
+            "lat": 35.8467077,
+            "lng": 139.5750122,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 1940.5
+        },
+        {
+            "id": "564628188",
+            "lat": 35.8468646,
+            "lng": 139.5752515,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 1968.2
+        },
+        {
+            "id": "564628195",
+            "lat": 35.8468169,
+            "lng": 139.5753303,
+            "source": "osm",
+            "distance_from_route": 9.3,
+            "route_offset": 1968.5
+        },
+        {
+            "id": "305206257",
+            "lat": 35.8491587,
+            "lng": 139.579307,
+            "source": "jartic",
+            "distance_from_route": 9.7,
+            "route_offset": 2415.0
+        },
+        {
+            "id": "564628261",
+            "lat": 35.8492594,
+            "lng": 139.5793011,
+            "source": "osm",
+            "distance_from_route": 0.1,
+            "route_offset": 2420.6
+        },
+        {
+            "id": "11555427718",
+            "lat": 35.852237,
+            "lng": 139.5844798,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 2993.2
+        },
+        {
+            "id": "1058451200",
+            "lat": 35.8522989,
+            "lng": 139.5845761,
+            "source": "osm",
+            "distance_from_route": 0.1,
+            "route_offset": 3004.3
+        },
+        {
+            "id": "1058451202",
+            "lat": 35.8598056,
+            "lng": 139.5965071,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 4365.5
+        },
+        {
+            "id": "603032047",
+            "lat": 35.86206,
+            "lng": 139.6005364,
+            "source": "osm",
+            "distance_from_route": 0.1,
+            "route_offset": 4807.7
+        },
+        {
+            "id": "1333495177",
+            "lat": 35.8644731,
+            "lng": 139.6043181,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 5241.6
+        },
+        {
+            "id": "1064992252",
+            "lat": 35.8649712,
+            "lng": 139.6054892,
+            "source": "jartic",
+            "distance_from_route": 0.1,
+            "route_offset": 5361.2
+        },
+        {
+            "id": "314205773",
+            "lat": 35.8655065,
+            "lng": 139.6073738,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 5541.0
+        },
+        {
+            "id": "10779185590",
+            "lat": 35.8688437,
+            "lng": 139.6097614,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 5985.5
+        },
+        {
+            "id": "704412107",
+            "lat": 35.8689426,
+            "lng": 139.6098671,
+            "source": "jartic",
+            "distance_from_route": 7.2,
+            "route_offset": 5993.3
+        },
+        {
+            "id": "10779185589",
+            "lat": 35.8690657,
+            "lng": 139.6099856,
+            "source": "osm",
+            "distance_from_route": 0.0,
+            "route_offset": 6017.9
+        },
+        {
+            "id": "1162975753",
+            "lat": 35.8844162,
+            "lng": 139.6152778,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 8255.8
+        },
+        {
+            "id": "1163004704",
+            "lat": 35.8867225,
+            "lng": 139.6141673,
+            "source": "osm",
+            "distance_from_route": 8.5,
+            "route_offset": 8522.8
+        },
+        {
+            "id": "1163122223",
+            "lat": 35.8887119,
+            "lng": 139.613209,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 8768.7
+        },
+        {
+            "id": "716405173",
+            "lat": 35.888893,
+            "lng": 139.6138116,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 8826.3
+        },
+        {
+            "id": "671141207",
+            "lat": 35.8892327,
+            "lng": 139.6149438,
+            "source": "jartic",
+            "distance_from_route": 8.8,
+            "route_offset": 8926.6
+        },
+        {
+            "id": "314205622",
+            "lat": 35.8901491,
+            "lng": 139.618144,
+            "source": "osm",
+            "distance_from_route": 9.9,
+            "route_offset": 9231.3
+        },
+        {
+            "id": "704401706",
+            "lat": 35.8916269,
+            "lng": 139.6234469,
+            "source": "jartic",
+            "distance_from_route": 9.2,
+            "route_offset": 9737.2
+        },
+        {
+            "id": "1146744044",
+            "lat": 35.89214,
+            "lng": 139.6252528,
+            "source": "jartic",
+            "distance_from_route": 6.9,
+            "route_offset": 9911.9
+        },
+        {
+            "id": "1146888868",
+            "lat": 35.8925451,
+            "lng": 139.6266756,
+            "source": "jartic",
+            "distance_from_route": 6.1,
+            "route_offset": 10048.5
+        },
+        {
+            "id": "314205616",
+            "lat": 35.8928803,
+            "lng": 139.6278532,
+            "source": "osm",
+            "distance_from_route": 6.1,
+            "route_offset": 10161.0
+        },
+        {
+            "id": "2877115417",
+            "lat": 35.8929089,
+            "lng": 139.6279511,
+            "source": "jartic",
+            "distance_from_route": 9.7,
+            "route_offset": 10166.9
+        },
+        {
+            "id": "2877115539",
+            "lat": 35.8918776,
+            "lng": 139.6283783,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 10297.4
+        },
+        {
+            "id": "1146888835",
+            "lat": 35.8918573,
+            "lng": 139.6283042,
+            "source": "osm",
+            "distance_from_route": 7.3,
+            "route_offset": 10297.4
+        },
+        {
+            "id": "2110031376",
+            "lat": 35.8923133,
+            "lng": 139.6301816,
+            "source": "osm",
+            "distance_from_route": 10.0,
+            "route_offset": 10467.0
+        },
+        {
+            "id": "1146888945",
+            "lat": 35.8923995,
+            "lng": 139.6301491,
+            "source": "jartic",
+            "distance_from_route": 0.0,
+            "route_offset": 10467.6
+        },
+        {
+            "id": "10955717901",
+            "lat": 35.8924252,
+            "lng": 139.6302565,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 10477.7
+        },
+        {
+            "id": "1147136151",
+            "lat": 35.8936679,
+            "lng": 139.6345781,
+            "source": "jartic",
+            "distance_from_route": 9.4,
+            "route_offset": 10893.4
+        },
+        {
+            "id": "4000185522",
+            "lat": 35.8946089,
+            "lng": 139.6374738,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 11174.1
+        },
+        {
+            "id": "510591287",
+            "lat": 35.894642,
+            "lng": 139.6375687,
+            "source": "osm",
+            "distance_from_route": 9.6,
+            "route_offset": 11174.1
+        },
+        {
+            "id": "2108432736",
+            "lat": 35.8945533,
+            "lng": 139.6375604,
+            "source": "osm",
+            "distance_from_route": 8.7,
+            "route_offset": 11179.6
+        },
+        {
+            "id": "2877276517",
+            "lat": 35.8959068,
+            "lng": 139.64129,
+            "source": "jartic",
+            "distance_from_route": 1.6,
+            "route_offset": 11547.2
+        },
+        {
+            "id": "510591288",
+            "lat": 35.8959344,
+            "lng": 139.641314,
+            "source": "osm",
+            "distance_from_route": 0.6,
+            "route_offset": 11549.9
+        },
+        {
+            "id": "8380116839",
+            "lat": 35.895971,
+            "lng": 139.6414133,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 11560.0
+        },
+        {
+            "id": "1147133674",
+            "lat": 35.8963962,
+            "lng": 139.6424608,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 11665.9
+        },
+        {
+            "id": "1106031396",
+            "lat": 35.8988189,
+            "lng": 139.6547018,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 13066.7
+        },
+        {
+            "id": "1106031070",
+            "lat": 35.8981683,
+            "lng": 139.6624488,
+            "source": "jartic",
+            "distance_from_route": 7.8,
+            "route_offset": 13914.2
+        },
+        {
+            "id": "1126107693",
+            "lat": 35.8981959,
+            "lng": 139.6625172,
+            "source": "osm",
+            "distance_from_route": 6.7,
+            "route_offset": 13922.2
+        },
+        {
+            "id": "614591159",
+            "lat": 35.8953061,
+            "lng": 139.6634999,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 14262.6
+        },
+        {
+            "id": "614599183",
+            "lat": 35.8952439,
+            "lng": 139.6635223,
+            "source": "osm",
+            "distance_from_route": 7.6,
+            "route_offset": 14262.6
+        },
+        {
+            "id": "614591161",
+            "lat": 35.8952862,
+            "lng": 139.6634043,
+            "source": "osm",
+            "distance_from_route": 9.0,
+            "route_offset": 14262.6
+        },
+        {
+            "id": "2108120471",
+            "lat": 35.895222,
+            "lng": 139.663427,
+            "source": "osm",
+            "distance_from_route": 8.6,
+            "route_offset": 14270.6
+        },
+        {
+            "id": "528879197",
+            "lat": 35.8916273,
+            "lng": 139.6647635,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 14687.3
+        },
+        {
+            "id": "2358072809",
+            "lat": 35.8915166,
+            "lng": 139.6647136,
+            "source": "osm",
+            "distance_from_route": 7.6,
+            "route_offset": 14698.2
+        },
+        {
+            "id": "1160748681",
+            "lat": 35.8907077,
+            "lng": 139.6650793,
+            "source": "osm",
+            "distance_from_route": 7.1,
+            "route_offset": 14786.7
+        },
+        {
+            "id": "2358072797",
+            "lat": 35.8907007,
+            "lng": 139.6649908,
+            "source": "jartic",
+            "distance_from_route": 9.9,
+            "route_offset": 14786.7
+        },
+        {
+            "id": "1717875502",
+            "lat": 35.8869966,
+            "lng": 139.6663425,
+            "source": "jartic",
+            "distance_from_route": 6.0,
+            "route_offset": 15217.0
+        },
+        {
+            "id": "1160749383",
+            "lat": 35.8829467,
+            "lng": 139.6688028,
+            "source": "jartic",
+            "distance_from_route": 1.9,
+            "route_offset": 15733.6
+        },
+        {
+            "id": "2358072859",
+            "lat": 35.8798582,
+            "lng": 139.6725024,
+            "source": "osm",
+            "distance_from_route": 9.2,
+            "route_offset": 16214.0
+        },
+        {
+            "id": "440193587",
+            "lat": 35.8798762,
+            "lng": 139.6726195,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 16219.8
+        },
+        {
+            "id": "369961712",
+            "lat": 35.8780973,
+            "lng": 139.6760932,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 16595.6
+        },
+        {
+            "id": "2358072881",
+            "lat": 35.878005,
+            "lng": 139.6760991,
+            "source": "osm",
+            "distance_from_route": 9.3,
+            "route_offset": 16600.6
+        },
+        {
+            "id": "2358072826",
+            "lat": 35.8775695,
+            "lng": 139.6771905,
+            "source": "jartic",
+            "distance_from_route": 10.0,
+            "route_offset": 16710.9
+        },
+        {
+            "id": "1389173548",
+            "lat": 35.8747618,
+            "lng": 139.6802643,
+            "source": "osm",
+            "distance_from_route": 8.5,
+            "route_offset": 17128.5
+        },
+        {
+            "id": "369961713",
+            "lat": 35.8757076,
+            "lng": 139.6823967,
+            "source": "jartic",
+            "distance_from_route": 6.7,
+            "route_offset": 17351.2
+        },
+        {
+            "id": "3184544795",
+            "lat": 35.8779501,
+            "lng": 139.6869793,
+            "source": "osm",
+            "distance_from_route": 9.2,
+            "route_offset": 17831.2
+        },
+        {
+            "id": "1389173811",
+            "lat": 35.8778538,
+            "lng": 139.6870533,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 17853.0
+        },
+        {
+            "id": "1211248755",
+            "lat": 35.8788907,
+            "lng": 139.6889382,
+            "source": "osm",
+            "distance_from_route": 8.4,
+            "route_offset": 19006.2
+        },
+        {
+            "id": "529143824",
+            "lat": 35.8800645,
+            "lng": 139.6914117,
+            "source": "jartic",
+            "distance_from_route": 0.6,
+            "route_offset": 19272.9
+        },
+        {
+            "id": "1389174051",
+            "lat": 35.8808575,
+            "lng": 139.6938111,
+            "source": "jartic",
+            "distance_from_route": 7.9,
+            "route_offset": 19498.6
+        },
+        {
+            "id": "305205361",
+            "lat": 35.8892925,
+            "lng": 139.7088289,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 21165.4
+        },
+        {
+            "id": "390328131",
+            "lat": 35.8892133,
+            "lng": 139.7088707,
+            "source": "jartic",
+            "distance_from_route": 9.2,
+            "route_offset": 21165.4
+        },
+        {
+            "id": "305205363",
+            "lat": 35.8896643,
+            "lng": 139.7121057,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 21466.8
+        },
+        {
+            "id": "390328216",
+            "lat": 35.8887448,
+            "lng": 139.7160773,
+            "source": "osm",
+            "distance_from_route": 9.7,
+            "route_offset": 21838.8
+        },
+        {
+            "id": "305205365",
+            "lat": 35.8888218,
+            "lng": 139.7161681,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 21845.3
+        },
+        {
+            "id": "1864765814",
+            "lat": 35.8895654,
+            "lng": 139.7204008,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 22242.0
+        },
+        {
+            "id": "5103532952",
+            "lat": 35.8918111,
+            "lng": 139.7269666,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 22884.4
+        },
+        {
+            "id": "5103532953",
+            "lat": 35.8917368,
+            "lng": 139.7270245,
+            "source": "osm",
+            "distance_from_route": 9.5,
+            "route_offset": 22884.6
+        },
+        {
+            "id": "1864766145",
+            "lat": 35.8917826,
+            "lng": 139.7271272,
+            "source": "osm",
+            "distance_from_route": 10.0,
+            "route_offset": 22895.1
+        },
+        {
+            "id": "1864766247",
+            "lat": 35.8918575,
+            "lng": 139.727072,
+            "source": "jartic",
+            "distance_from_route": 0.3,
+            "route_offset": 22895.2
+        },
+        {
+            "id": "1864766474",
+            "lat": 35.8939779,
+            "lng": 139.7307609,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 23303.7
+        },
+        {
+            "id": "1864766477",
+            "lat": 35.8940383,
+            "lng": 139.7308507,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 23314.2
+        },
+        {
+            "id": "1864766806",
+            "lat": 35.8974464,
+            "lng": 139.7358097,
+            "source": "osm",
+            "distance_from_route": 9.5,
+            "route_offset": 23890.6
+        },
+        {
+            "id": "547566151",
+            "lat": 35.8992566,
+            "lng": 139.738775,
+            "source": "osm",
+            "distance_from_route": 0.0,
+            "route_offset": 24234.7
+        },
+        {
+            "id": "547566153",
+            "lat": 35.8991877,
+            "lng": 139.7388388,
+            "source": "osm",
+            "distance_from_route": 9.6,
+            "route_offset": 24235.0
+        },
+        {
+            "id": "8304908386",
+            "lat": 35.8993712,
+            "lng": 139.7386654,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 24251.1
+        },
+        {
+            "id": "4729736825",
+            "lat": 35.9008008,
+            "lng": 139.7370581,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 24466.4
+        },
+        {
+            "id": "1864766786",
+            "lat": 35.8973252,
+            "lng": 139.7359782,
+            "source": "osm",
+            "distance_from_route": 0.6,
+            "route_offset": 26052.6
+        },
+        {
+            "id": "1864766472",
+            "lat": 35.8939514,
+            "lng": 139.7309053,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 26644.5
+        },
+        {
+            "id": "1864766469",
+            "lat": 35.8938897,
+            "lng": 139.7308168,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 26655.0
+        },
+        {
+            "id": "1864765088",
+            "lat": 35.8870869,
+            "lng": 139.7243807,
+            "source": "jartic",
+            "distance_from_route": 6.3,
+            "route_offset": 27873.9
+        },
+        {
+            "id": "1864765085",
+            "lat": 35.8870809,
+            "lng": 139.7244632,
+            "source": "osm",
+            "distance_from_route": 0.3,
+            "route_offset": 27877.5
+        },
+        {
+            "id": "309354668",
+            "lat": 35.8848122,
+            "lng": 139.7257265,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 28154.3
+        },
+        {
+            "id": "547566079",
+            "lat": 35.8611101,
+            "lng": 139.7350303,
+            "source": "osm",
+            "distance_from_route": 0.0,
+            "route_offset": 31055.1
+        },
+        {
+            "id": "2542727075",
+            "lat": 35.853268,
+            "lng": 139.7339301,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 31933.7
+        },
+        {
+            "id": "7131769052",
+            "lat": 35.8530718,
+            "lng": 139.7338774,
+            "source": "jartic",
+            "distance_from_route": 6.7,
+            "route_offset": 31949.6
+        },
+        {
+            "id": "7131769038",
+            "lat": 35.852863,
+            "lng": 139.7338163,
+            "source": "osm",
+            "distance_from_route": 9.1,
+            "route_offset": 31973.6
+        },
+        {
+            "id": "2374439674",
+            "lat": 35.8514535,
+            "lng": 139.724667,
+            "source": "osm",
+            "distance_from_route": 8.7,
+            "route_offset": 32816.4
+        },
+        {
+            "id": "2338936221",
+            "lat": 35.8488486,
+            "lng": 139.7137192,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 33845.4
+        },
+        {
+            "id": "2338936248",
+            "lat": 35.8488102,
+            "lng": 139.7135117,
+            "source": "osm",
+            "distance_from_route": 0.0,
+            "route_offset": 33864.7
+        },
+        {
+            "id": "1189182573",
+            "lat": 35.8476908,
+            "lng": 139.7106189,
+            "source": "jartic",
+            "distance_from_route": 0.1,
+            "route_offset": 34188.4
+        },
+        {
+            "id": "568959502",
+            "lat": 35.8476168,
+            "lng": 139.7065715,
+            "source": "osm",
+            "distance_from_route": 0.4,
+            "route_offset": 35123.9
+        },
+        {
+            "id": "823300671",
+            "lat": 35.8478084,
+            "lng": 139.7063156,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 35154.9
+        },
+        {
+            "id": "1189183364",
+            "lat": 35.8481624,
+            "lng": 139.7057468,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 35219.7
+        },
+        {
+            "id": "1189183069",
+            "lat": 35.8484205,
+            "lng": 139.7042862,
+            "source": "jartic",
+            "distance_from_route": 0.3,
+            "route_offset": 35355.5
+        },
+        {
+            "id": "1408532746",
+            "lat": 35.8484469,
+            "lng": 139.7007443,
+            "source": "jartic",
+            "distance_from_route": 0.3,
+            "route_offset": 35675.2
+        },
+        {
+            "id": "1189275724",
+            "lat": 35.8484425,
+            "lng": 139.6981899,
+            "source": "jartic",
+            "distance_from_route": 6.3,
+            "route_offset": 35899.1
+        },
+        {
+            "id": "1189275705",
+            "lat": 35.8483914,
+            "lng": 139.6956447,
+            "source": "jartic",
+            "distance_from_route": 3.3,
+            "route_offset": 36131.8
+        },
+        {
+            "id": "1189183849",
+            "lat": 35.8476786,
+            "lng": 139.6908374,
+            "source": "jartic",
+            "distance_from_route": 0.3,
+            "route_offset": 36575.7
+        },
+        {
+            "id": "1874057145",
+            "lat": 35.8476766,
+            "lng": 139.6906959,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 36588.3
+        },
+        {
+            "id": "528883695",
+            "lat": 35.8489059,
+            "lng": 139.6869249,
+            "source": "jartic",
+            "distance_from_route": 0.6,
+            "route_offset": 36963.0
+        },
+        {
+            "id": "528879189",
+            "lat": 35.8538842,
+            "lng": 139.681051,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 37755.3
+        },
+        {
+            "id": "13259883981",
+            "lat": 35.8529808,
+            "lng": 139.677719,
+            "source": "jartic",
+            "distance_from_route": 7.6,
+            "route_offset": 38069.5
+        },
+        {
+            "id": "529143913",
+            "lat": 35.8513419,
+            "lng": 139.6741165,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 38464.7
+        },
+        {
+            "id": "529456176",
+            "lat": 35.8513741,
+            "lng": 139.6705036,
+            "source": "jartic",
+            "distance_from_route": 0.2,
+            "route_offset": 38914.7
+        },
+        {
+            "id": "528879172",
+            "lat": 35.8500724,
+            "lng": 139.6679097,
+            "source": "jartic",
+            "distance_from_route": 4.1,
+            "route_offset": 39185.6
+        },
+        {
+            "id": "1038234557",
+            "lat": 35.8568269,
+            "lng": 139.6559235,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 40678.1
+        },
+        {
+            "id": "529143750",
+            "lat": 35.8565391,
+            "lng": 139.6543704,
+            "source": "jartic",
+            "distance_from_route": 0.1,
+            "route_offset": 40821.8
+        },
+        {
+            "id": "8543009408",
+            "lat": 35.8550313,
+            "lng": 139.6513465,
+            "source": "jartic",
+            "distance_from_route": 9.4,
+            "route_offset": 41141.2
+        },
+        {
+            "id": "7083406246",
+            "lat": 35.854949,
+            "lng": 139.6513515,
+            "source": "osm",
+            "distance_from_route": 0.2,
+            "route_offset": 41153.0
+        },
+        {
+            "id": "12686357766",
+            "lat": 35.8542636,
+            "lng": 139.6496047,
+            "source": "jartic",
+            "distance_from_route": 8.6,
+            "route_offset": 41324.1
+        },
+        {
+            "id": "12686357767",
+            "lat": 35.8543253,
+            "lng": 139.6495965,
+            "source": "osm",
+            "distance_from_route": 7.3,
+            "route_offset": 41332.3
+        },
+        {
+            "id": "1039172790",
+            "lat": 35.854165,
+            "lng": 139.6476225,
+            "source": "jartic",
+            "distance_from_route": 9.0,
+            "route_offset": 41503.4
+        },
+        {
+            "id": "1170375223",
+            "lat": 35.8537495,
+            "lng": 139.6457195,
+            "source": "jartic",
+            "distance_from_route": 5.9,
+            "route_offset": 41684.7
+        },
+        {
+            "id": "1039179183",
+            "lat": 35.8528856,
+            "lng": 139.6425335,
+            "source": "jartic",
+            "distance_from_route": 4.5,
+            "route_offset": 41989.1
+        },
+        {
+            "id": "1058294782",
+            "lat": 35.8531823,
+            "lng": 139.6391202,
+            "source": "jartic",
+            "distance_from_route": 0.3,
+            "route_offset": 42304.6
+        },
+        {
+            "id": "1352140446",
+            "lat": 35.8527059,
+            "lng": 139.6380179,
+            "source": "jartic",
+            "distance_from_route": 8.2,
+            "route_offset": 42426.0
+        },
+        {
+            "id": "529143936",
+            "lat": 35.8518102,
+            "lng": 139.6370313,
+            "source": "jartic",
+            "distance_from_route": 6.2,
+            "route_offset": 42561.8
+        },
+        {
+            "id": "1166658897",
+            "lat": 35.8515029,
+            "lng": 139.6365445,
+            "source": "jartic",
+            "distance_from_route": 7.2,
+            "route_offset": 42616.5
+        },
+        {
+            "id": "1166657823",
+            "lat": 35.8504665,
+            "lng": 139.6345286,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 42838.7
+        },
+        {
+            "id": "1166660203",
+            "lat": 35.8494952,
+            "lng": 139.6326653,
+            "source": "jartic",
+            "distance_from_route": 0.7,
+            "route_offset": 43038.1
+        },
+        {
+            "id": "1352144001",
+            "lat": 35.848877,
+            "lng": 139.631484,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 43165.4
+        },
+        {
+            "id": "529466604",
+            "lat": 35.8488621,
+            "lng": 139.6314575,
+            "source": "osm",
+            "distance_from_route": 2.8,
+            "route_offset": 43165.6
+        },
+        {
+            "id": "529143937",
+            "lat": 35.8487241,
+            "lng": 139.6311785,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 43198.0
+        },
+        {
+            "id": "799054735",
+            "lat": 35.8463467,
+            "lng": 139.6262866,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 43713.3
+        },
+        {
+            "id": "529143939",
+            "lat": 35.8462257,
+            "lng": 139.6259919,
+            "source": "osm",
+            "distance_from_route": 0.5,
+            "route_offset": 43743.5
+        },
+        {
+            "id": "564720036",
+            "lat": 35.8450938,
+            "lng": 139.6240586,
+            "source": "jartic",
+            "distance_from_route": 0.4,
+            "route_offset": 43960.7
+        },
+        {
+            "id": "745384607",
+            "lat": 35.8419207,
+            "lng": 139.6199867,
+            "source": "jartic",
+            "distance_from_route": 3.7,
+            "route_offset": 44467.7
+        },
+        {
+            "id": "12723470478",
+            "lat": 35.840733,
+            "lng": 139.6179453,
+            "source": "jartic",
+            "distance_from_route": 0.5,
+            "route_offset": 44697.7
+        }
+    ],
+    "count": 139,
+    "data_version": "2026-08-16T20:21:06Z"
+}

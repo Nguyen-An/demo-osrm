@@ -97,6 +97,34 @@ button { font: inherit; }
   color: #172033;
 }
 
+.traffic-signal-popup {
+  display: grid;
+  gap: 3px;
+  min-width: 220px;
+  color: #172033;
+  line-height: 1.45;
+}
+
+.traffic-signal-popup strong { font-size: 14px; }
+.traffic-signal-popup div { font-size: 12px; }
+
+.osm-traffic-signal-icon {
+  background: transparent;
+  border: 0;
+}
+
+.osm-traffic-signal-icon span {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #ffffff;
+  border-radius: 9999px;
+  background: #ef4444;
+  box-shadow: 0 2px 8px rgb(7 17 31 / 45%);
+}
+
+.osm-traffic-signal-icon span.is-jartic { background: #f59e0b; }
+
 .route-playback-marker {
   position: relative;
   display: block;

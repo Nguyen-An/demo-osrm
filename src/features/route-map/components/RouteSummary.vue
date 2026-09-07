@@ -40,15 +40,12 @@ const formatDuration = (seconds: number) => {
       </div>
       <div class="rounded-xl border border-white/8 bg-white/[0.04] p-4">
         <p class="text-xs font-medium uppercase tracking-wider text-slate-500">Cảnh báo</p>
-        <p class="mt-2 text-lg font-bold" :class="route.warning_points.length ? 'text-amber-300' : 'text-emerald-300'">
-          {{ route.warning_points.length }}
-        </p>
       </div>
     </div>
 
     <div class="mt-7 flex-1">
       <p class="mb-3 text-xs font-semibold uppercase tracking-[0.15em] text-slate-500">Thứ tự điểm</p>
-      <ol class="space-y-1.5">
+      <ol class="max-h-[min(24rem,40vh)] space-y-1.5 overflow-y-auto overscroll-contain pr-1">
         <li v-for="(step, index) in route.steps" :key="step.id" class="flex items-center gap-3 rounded-lg px-2 py-2 text-sm text-slate-300 hover:bg-white/[0.04]">
           <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full text-xs font-bold"
             :class="index === 0 ? 'bg-emerald-400 text-emerald-950' : index === route.steps.length - 1 ? 'bg-rose-400 text-rose-950' : 'bg-slate-700 text-slate-200'">

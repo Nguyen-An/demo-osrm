@@ -6,6 +6,9 @@ import { useRoutePlayback } from '../../route-map/composables/useRoutePlayback'
 import type { RouteData } from '../../route-map/models/route.types'
 import { decodeRoutePolyline } from '../../route-map/utils/decode-polyline'
 import { coordinateAtProgress, measureRoute, type RouteCoordinate } from '../../route-map/utils/route-distance'
+import type { TrafficSignal } from '../../traffic-signals/models/traffic-signal.types'
+import { fetchTrafficSignals } from '../../traffic-signals/services/traffic-signals'
+import { createTrafficSignalPopup } from '../../traffic-signals/utils/traffic-signal-popup'
 import type { OneWayRoad } from '../models/overpass.types'
 import { fetchOneWayRoads } from '../services/openstreet-oneway'
 
@@ -16,16 +19,22 @@ const mapError = ref('')
 const showRoute = ref(true)
 const showMarkers = ref(true)
 const showOneWay = ref(true)
+const showTrafficSignals = ref(true)
 const isLoadingOneWay = ref(false)
+const isLoadingTrafficSignals = ref(false)
 const oneWayError = ref('')
+const trafficSignalsError = ref('')
 let map: LeafletMap | null = null
 let routeGroup: LayerGroup | null = null
 let markerGroup: LayerGroup | null = null
 let oneWayGroup: LayerGroup | null = null
+let trafficSignalsGroup: LayerGroup | null = null
 let routeLine: Polyline | null = null
 let playbackMarker: CircleMarker | null = null
 let oneWayRoads: OneWayRoad[] = []
 let oneWayRequest: AbortController | null = null
+let trafficSignalsRequest: AbortController | null = null
+const trafficSignals = ref<TrafficSignal[]>([])
 
 const MIN_ONE_WAY_ZOOM = 15
 const MAX_ONE_WAY_ARROWS = 600
@@ -198,6 +207,55 @@ function addStepMarkers() {
   })
 }
 
+function trafficSignalIcon(source: string) {
+  return L.divIcon({
+    className: 'osm-traffic-signal-icon',
+    html: `<span class="${source === 'jartic' ? 'is-jartic' : ''}"></span>`,
+    iconSize: [16, 16],
+    iconAnchor: [8, 8],
+  })
+}
+
+function addTrafficSignals() {
+  if (!map || trafficSignals.value.length === 0) return
+  trafficSignalsGroup = L.layerGroup()
+  trafficSignals.value.forEach((signal) => {
+    L.marker([signal.lat, signal.lng], {
+      icon: trafficSignalIcon(signal.source),
+      keyboard: true,
+      title: `Đèn tín hiệu ${signal.id}`,
+      pane: 'trafficSignalsPane',
+    })
+      .bindPopup(createTrafficSignalPopup(signal))
+      .addTo(trafficSignalsGroup!)
+  })
+  if (showTrafficSignals.value) trafficSignalsGroup.addTo(map)
+}
+
+function fitTrafficSignals() {
+  if (!map || trafficSignals.value.length === 0) return
+  map.stop()
+  const bounds = L.latLngBounds(trafficSignals.value.map(({ lat, lng }) => [lat, lng]))
+  map.fitBounds(bounds, { padding: [55, 55], maxZoom: 17 })
+}
+
+async function loadTrafficSignals() {
+  isLoadingTrafficSignals.value = true
+  trafficSignalsError.value = ''
+  trafficSignalsRequest = new AbortController()
+
+  try {
+    const response = await fetchTrafficSignals(trafficSignalsRequest.signal)
+    trafficSignals.value = response.signals
+    addTrafficSignals()
+  } catch (error) {
+    if (error instanceof DOMException && error.name === 'AbortError') return
+    trafficSignalsError.value = error instanceof Error ? error.message : 'Không thể tải đèn tín hiệu.'
+  } finally {
+    isLoadingTrafficSignals.value = false
+  }
+}
+
 function updatePlaybackPosition(progress: number) {
   const [longitude, latitude] = coordinateAtProgress(routeCoordinates.value, routeMeasure.value, progress)
   playbackMarker?.setLatLng([latitude, longitude])
@@ -233,6 +291,12 @@ watch(showMarkers, (visible) => {
 
 watch(showOneWay, syncOneWayVisibility)
 
+watch(showTrafficSignals, (visible) => {
+  if (!map || !trafficSignalsGroup) return
+  if (visible) trafficSignalsGroup.addTo(map)
+  else trafficSignalsGroup.removeFrom(map)
+})
+
 onMounted(() => {
   if (!mapContainer.value || routeCoordinates.value.length === 0) {
     mapError.value = 'Không có tọa độ hợp lệ để hiển thị.'
@@ -246,6 +310,8 @@ onMounted(() => {
     oneWayPane.style.zIndex = '440'
     oneWayPane.style.pointerEvents = 'none'
     oneWayGroup = L.layerGroup()
+    const trafficSignalsPane = map.createPane('trafficSignalsPane')
+    trafficSignalsPane.style.zIndex = '460'
     map.on('zoomend', handleZoomEnd)
     L.control.zoom({ position: 'bottomright' }).addTo(map)
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -259,6 +325,7 @@ onMounted(() => {
     addStepMarkers()
     addPlaybackMarker()
     fitRoute()
+    void loadTrafficSignals()
     void loadOneWayRoads()
     requestAnimationFrame(() => map?.invalidateSize())
   } catch (error) {
@@ -267,6 +334,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  trafficSignalsRequest?.abort()
   oneWayRequest?.abort()
   map?.off('zoomend', handleZoomEnd)
   map?.remove()
@@ -281,6 +349,7 @@ onBeforeUnmount(() => {
     <div class="absolute left-3 right-3 top-3 z-[1000] flex flex-wrap items-center gap-2 sm:left-4 sm:right-auto sm:top-4">
       <div class="flex items-center gap-1 rounded-xl border border-white/60 bg-white/95 p-1 text-sm text-slate-700 shadow-lg backdrop-blur">
         <button class="rounded-lg px-3 py-2 font-semibold transition hover:bg-slate-100" type="button" @click="fitRoute">Căn tuyến</button>
+        <button class="rounded-lg px-3 py-2 font-semibold transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-50" type="button" :disabled="trafficSignals.length === 0" @click="fitTrafficSignals">Căn đèn</button>
         <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showRoute ? 'bg-cyan-100 text-cyan-800' : 'hover:bg-slate-100'" type="button" @click="showRoute = !showRoute">Đường đi</button>
         <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showMarkers ? 'bg-cyan-100 text-cyan-800' : 'hover:bg-slate-100'" type="button" @click="showMarkers = !showMarkers">Điểm</button>
         <button
@@ -291,6 +360,14 @@ onBeforeUnmount(() => {
           @click="showOneWay = !showOneWay"
         >
           {{ isLoadingOneWay ? 'Một chiều…' : 'Một chiều' }}
+        </button>
+        <button
+          class="rounded-lg px-3 py-2 font-semibold transition"
+          :class="showTrafficSignals ? 'bg-rose-100 text-rose-800' : 'hover:bg-slate-100'"
+          type="button"
+          @click="showTrafficSignals = !showTrafficSignals"
+        >
+          {{ isLoadingTrafficSignals ? 'Đèn…' : `Đèn tín hiệu (${trafficSignals.length})` }}
         </button>
       </div>
     </div>
@@ -312,6 +389,11 @@ onBeforeUnmount(() => {
       <span class="flex items-center gap-1.5"><i class="h-1 w-6 border-t-2 border-dashed border-amber-500"></i>Đoạn đi trùng</span>
       <span class="flex items-center gap-1 text-sky-700"><b class="text-base leading-none">➤</b>Hướng đi</span>
       <span v-if="showOneWay" class="flex items-center gap-1 text-amber-700"><b class="text-base leading-none">➜</b>Một chiều (OSM)</span>
+      <span v-if="showTrafficSignals" class="flex items-center gap-1 text-rose-700"><i class="h-3 w-3 rounded-full border-2 border-white bg-rose-500 shadow"></i>Đèn tín hiệu</span>
+    </div>
+
+    <div v-if="trafficSignalsError" class="absolute bottom-20 left-3 z-[1000] max-w-sm rounded-lg border border-amber-300 bg-amber-50/95 px-3 py-2 text-xs font-medium text-amber-800 shadow-lg sm:left-4">
+      {{ trafficSignalsError }}
     </div>
 
     <div v-if="oneWayError" class="absolute bottom-20 left-3 z-[1000] max-w-sm rounded-lg border border-amber-300 bg-amber-50/95 px-3 py-2 text-xs font-medium text-amber-800 shadow-lg sm:left-4">

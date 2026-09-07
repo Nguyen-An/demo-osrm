@@ -6,6 +6,9 @@ import { useRoutePlayback } from '../composables/useRoutePlayback'
 import type { RouteData } from '../models/route.types'
 import { decodeRoutePolyline } from '../utils/decode-polyline'
 import { coordinateAtProgress, measureRoute, type RouteCoordinate } from '../utils/route-distance'
+import type { TrafficSignal } from '../../traffic-signals/models/traffic-signal.types'
+import { fetchTrafficSignals } from '../../traffic-signals/services/traffic-signals'
+import { createTrafficSignalPopup } from '../../traffic-signals/utils/traffic-signal-popup'
 
 const props = defineProps<{ route: RouteData }>()
 
@@ -14,9 +17,15 @@ const mapError = ref('')
 const showRoute = ref(true)
 const showMarkers = ref(true)
 const showOneWay = ref(true)
+const showTrafficSignals = ref(true)
+const isLoadingTrafficSignals = ref(false)
+const trafficSignalsError = ref('')
 let map: MapboxMap | null = null
 let markers: Marker[] = []
 let playbackMarker: Marker | null = null
+const trafficSignals = ref<TrafficSignal[]>([])
+let trafficSignalsRequest: AbortController | null = null
+let trafficSignalPopup: mapboxgl.Popup | null = null
 
 const routeCoordinates = computed(() => decodeRoutePolyline(props.route.polyline, props.route.steps))
 const playbackCoordinates = computed(() => routeCoordinates.value as RouteCoordinate[])
@@ -70,12 +79,81 @@ const routeLayerIds = [
 ]
 
 const ONE_WAY_LAYER_ID = 'mapbox-oneway-arrows'
+const TRAFFIC_SIGNALS_SOURCE_ID = 'traffic-signals'
+const TRAFFIC_SIGNALS_LAYER_ID = 'traffic-signals-circles'
 
 function fitRoute() {
   if (!map || routeCoordinates.value.length === 0) return
   const bounds = new LngLatBounds()
   routeCoordinates.value.forEach((coordinate) => bounds.extend(coordinate))
   map.fitBounds(bounds, { padding: 70, duration: 800, maxZoom: 17 })
+}
+
+function fitTrafficSignals() {
+  if (!map || trafficSignals.value.length === 0) return
+  map.stop()
+  const bounds = new LngLatBounds()
+  trafficSignals.value.forEach(({ lng, lat }) => bounds.extend([lng, lat]))
+  map.fitBounds(bounds, { padding: 70, duration: 800, maxZoom: 17 })
+}
+
+function addTrafficSignalsLayer() {
+  if (!map || trafficSignals.value.length === 0) return
+  map.addSource(TRAFFIC_SIGNALS_SOURCE_ID, {
+    type: 'geojson',
+    data: {
+      type: 'FeatureCollection',
+      features: trafficSignals.value.map((signal) => ({
+        type: 'Feature' as const,
+        properties: { ...signal },
+        geometry: { type: 'Point' as const, coordinates: [signal.lng, signal.lat] },
+      })),
+    },
+  })
+  map.addLayer({
+    id: TRAFFIC_SIGNALS_LAYER_ID,
+    type: 'circle',
+    source: TRAFFIC_SIGNALS_SOURCE_ID,
+    layout: { visibility: showTrafficSignals.value ? 'visible' : 'none' },
+    paint: {
+      'circle-radius': ['interpolate', ['linear'], ['zoom'], 8, 4, 16, 8],
+      'circle-color': ['match', ['get', 'source'], 'jartic', '#f59e0b', '#ef4444'],
+      'circle-stroke-color': '#ffffff',
+      'circle-stroke-width': 2,
+      'circle-opacity': 0.95,
+    },
+  })
+
+  map.on('mouseenter', TRAFFIC_SIGNALS_LAYER_ID, () => { if (map) map.getCanvas().style.cursor = 'pointer' })
+  map.on('mouseleave', TRAFFIC_SIGNALS_LAYER_ID, () => { if (map) map.getCanvas().style.cursor = '' })
+  map.on('click', TRAFFIC_SIGNALS_LAYER_ID, (event) => {
+    const id = event.features?.[0]?.properties?.id
+    const selected = trafficSignals.value.find((signal) => signal.id === String(id))
+    if (!selected) return
+    trafficSignalPopup?.remove()
+    trafficSignalPopup = new mapboxgl.Popup({ offset: 12 })
+      .setLngLat([selected.lng, selected.lat])
+      .setDOMContent(createTrafficSignalPopup(selected))
+      .addTo(map!)
+  })
+}
+
+async function loadTrafficSignals() {
+  if (!map) return
+  isLoadingTrafficSignals.value = true
+  trafficSignalsError.value = ''
+  trafficSignalsRequest = new AbortController()
+
+  try {
+    const response = await fetchTrafficSignals(trafficSignalsRequest.signal)
+    trafficSignals.value = response.signals
+    addTrafficSignalsLayer()
+  } catch (error) {
+    if (error instanceof DOMException && error.name === 'AbortError') return
+    trafficSignalsError.value = error instanceof Error ? error.message : 'Không thể tải đèn tín hiệu.'
+  } finally {
+    isLoadingTrafficSignals.value = false
+  }
 }
 
 function addRouteLayer() {
@@ -247,6 +325,12 @@ watch(showOneWay, (visible) => {
   }
 })
 
+watch(showTrafficSignals, (visible) => {
+  if (map?.getLayer(TRAFFIC_SIGNALS_LAYER_ID)) {
+    map.setLayoutProperty(TRAFFIC_SIGNALS_LAYER_ID, 'visibility', visible ? 'visible' : 'none')
+  }
+})
+
 onMounted(() => {
   const token = import.meta.env.VITE_MAPBOX_ACCESS_TOKEN
   if (!token) {
@@ -273,6 +357,7 @@ onMounted(() => {
       addMarkers()
       addPlaybackMarker()
       fitRoute()
+      void loadTrafficSignals()
     })
     map.on('error', (event) => {
       if (!map?.loaded()) mapError.value = event.error?.message || 'Không thể tải bản đồ Mapbox.'
@@ -283,6 +368,8 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  trafficSignalsRequest?.abort()
+  trafficSignalPopup?.remove()
   markers.forEach((marker) => marker.remove())
   playbackMarker?.remove()
   map?.remove()
@@ -296,9 +383,13 @@ onBeforeUnmount(() => {
     <div class="absolute left-3 right-3 top-3 z-10 flex flex-wrap items-center gap-2 sm:left-4 sm:right-auto sm:top-4">
       <div class="flex items-center gap-1 rounded-xl border border-white/60 bg-white/90 p-1 text-sm text-slate-700 shadow-lg backdrop-blur">
         <button class="rounded-lg px-3 py-2 font-semibold transition hover:bg-slate-100" type="button" @click="fitRoute">Căn tuyến</button>
+        <button class="rounded-lg px-3 py-2 font-semibold transition hover:bg-slate-100 disabled:cursor-not-allowed disabled:opacity-50" type="button" :disabled="trafficSignals.length === 0" @click="fitTrafficSignals">Căn đèn</button>
         <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showRoute ? 'bg-cyan-100 text-cyan-800' : 'hover:bg-slate-100'" type="button" @click="showRoute = !showRoute">Đường đi</button>
         <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showMarkers ? 'bg-cyan-100 text-cyan-800' : 'hover:bg-slate-100'" type="button" @click="showMarkers = !showMarkers">Điểm</button>
         <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showOneWay ? 'bg-amber-100 text-amber-800' : 'hover:bg-slate-100'" type="button" @click="showOneWay = !showOneWay">Một chiều</button>
+        <button class="rounded-lg px-3 py-2 font-semibold transition" :class="showTrafficSignals ? 'bg-rose-100 text-rose-800' : 'hover:bg-slate-100'" type="button" @click="showTrafficSignals = !showTrafficSignals">
+          {{ isLoadingTrafficSignals ? 'Đèn…' : `Đèn tín hiệu (${trafficSignals.length})` }}
+        </button>
       </div>
     </div>
 
@@ -319,6 +410,11 @@ onBeforeUnmount(() => {
       <span class="flex items-center gap-1.5"><i class="h-1 w-6 rounded-full bg-amber-500"></i>Lượt trùng</span>
       <span class="flex items-center gap-1 text-sky-700"><b class="text-base leading-none">➤</b>Hướng đi</span>
       <span v-if="showOneWay" class="flex items-center gap-1 text-amber-700"><b class="text-base leading-none">➜</b>Đường một chiều</span>
+      <span v-if="showTrafficSignals" class="flex items-center gap-1 text-rose-700"><i class="h-3 w-3 rounded-full border-2 border-white bg-rose-500 shadow"></i>Đèn tín hiệu</span>
+    </div>
+
+    <div v-if="trafficSignalsError" class="absolute bottom-20 left-3 z-10 max-w-sm rounded-lg border border-amber-300 bg-amber-50/95 px-3 py-2 text-xs font-medium text-amber-800 shadow-lg sm:left-4">
+      {{ trafficSignalsError }}
     </div>
 
     <div v-if="mapError" class="absolute inset-0 z-20 grid place-items-center bg-[#07111f] p-6 text-center">

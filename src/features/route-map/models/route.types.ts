@@ -15,5 +15,4 @@ export interface RouteData {
   polyline: string
   raw_routes: Array<{ geometry: string; duration: number; distance: number }>
   invalid_points: unknown[]
-  warning_points: unknown[]
 }
